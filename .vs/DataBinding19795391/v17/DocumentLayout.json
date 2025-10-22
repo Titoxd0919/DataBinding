@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\angel\\Desktop\\Practica 12\\DataBinding19795391\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{29C99690-D078-4F75-994B-4A0324E28070}|DataBinding19795391\\DataBinding19795391.csproj|c:\\users\\angel\\desktop\\practica 12\\databinding19795391\\databinding19795391\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{29C99690-D078-4F75-994B-4A0324E28070}|DataBinding19795391\\DataBinding19795391.csproj|solutionrelative:databinding19795391\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29C99690-D078-4F75-994B-4A0324E28070}|DataBinding19795391\\DataBinding19795391.csproj|c:\\users\\angel\\desktop\\practica 12\\databinding19795391\\databinding19795391\\alumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29C99690-D078-4F75-994B-4A0324E28070}|DataBinding19795391\\DataBinding19795391.csproj|solutionrelative:databinding19795391\\alumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29C99690-D078-4F75-994B-4A0324E28070}|DataBinding19795391\\DataBinding19795391.csproj|c:\\users\\angel\\desktop\\practica 12\\databinding19795391\\databinding19795391\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29C99690-D078-4F75-994B-4A0324E28070}|DataBinding19795391\\DataBinding19795391.csproj|solutionrelative:databinding19795391\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\angel\\Desktop\\Practica 12\\DataBinding19795391\\DataBinding19795391\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "DataBinding19795391\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\angel\\Desktop\\Practica 12\\DataBinding19795391\\DataBinding19795391\\MainPage.xaml.cs",
+              "RelativeToolTip": "DataBinding19795391\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAASwAsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T03:02:54.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\angel\\Desktop\\Practica 12\\DataBinding19795391\\DataBinding19795391\\MainPage.xaml",
+              "RelativeDocumentMoniker": "DataBinding19795391\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\angel\\Desktop\\Practica 12\\DataBinding19795391\\DataBinding19795391\\MainPage.xaml",
+              "RelativeToolTip": "DataBinding19795391\\MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-21T02:51:11.052Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Alumno.cs",
+              "DocumentMoniker": "C:\\Users\\angel\\Desktop\\Practica 12\\DataBinding19795391\\DataBinding19795391\\Alumno.cs",
+              "RelativeDocumentMoniker": "DataBinding19795391\\Alumno.cs",
+              "ToolTip": "C:\\Users\\angel\\Desktop\\Practica 12\\DataBinding19795391\\DataBinding19795391\\Alumno.cs",
+              "RelativeToolTip": "DataBinding19795391\\Alumno.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAUwBIAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T02:19:49.969Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
